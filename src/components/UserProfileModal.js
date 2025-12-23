@@ -20,7 +20,8 @@ const UserProfileModal = ({ isOpen, onClose }) => {
   };
 
   const handleSaveProfile = () => {
-    // In a real app, this would update the user profile via API
+    // Update user preferences using the context function
+    updateUserPreferences(editData);
     setIsEditing(false);
     console.log('Profile updated:', editData);
   };
